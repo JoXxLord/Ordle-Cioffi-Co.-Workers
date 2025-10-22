@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ordle: Cioffi Co. Workers</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="Cioffi.png">
+</head>
+<body>
+
+  <div id="login">
+    <div class="login-container">
+      <h2>Iniciar Sesión</h2>
+      <form id="login-form">
+        <input type="text" id="usuario" placeholder="Usuario" required>
+        <input type="password" id="password" placeholder="Contraseña" required>
+        <button type="submit">Ingresar</button>
+      </form>
+      <button id="mostrar-registro">Registrarse</button>
+
+      <div id="registro" style="display:none; margin-top:15px;">
+        <h3>Registro de Usuario</h3>
+        <input type="text" id="nuevo-usuario" placeholder="Nuevo usuario" required>
+        <input type="password" id="nuevo-password" placeholder="Contraseña" required>
+        <button id="registrar-btn">Registrar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="app" style="display:none;">
+    <div class="main-container">
+      <div class="left-column">
+
+        <div class="panel" id="panel-calendario">
+          <h2>Calendario</h2>
+          <div id="calendario"></div>
+        </div>
+
+        <div class="panel" id="panel-citas">
+          <h2>Agendar trabajos</h2>
+          <form id="citas-form">
+            <input type="text" id="titulo" placeholder="Título del trabajo" required>
+            <textarea id="descripcion" placeholder="Descripción"></textarea>
+
+            <button type="submit" id="guardar-trabajo-btn">Guardar trabajo</button>
+          </form>
+          <h3>Trabajos guardados</h3>
+          <div id="citas-lista"></div>
+        </div>
+
+        <div class="panel" id="panel-notas">
+          <h2>Notas</h2>
+
+          <input type="text" id="nota-input" placeholder="Escribe una nota...">
+          <button id="agregar-nota">Agregar Nota</button>
+          <div id="notas"></div>
+        </div>
+      </div>
+
+      <div class="chat-container" id="chat-panel">
+        <h2>Chat</h2>
+
+        <div class="chat-wrapper">
+          <div id="chat-admin-list" class="hidden"></div>
+
+          <div id="chat-box">
+            <div id="mensajes" class="mensajes"></div>
+            <div class="chat-input">
+              <input type="text" id="mensaje-input" placeholder="Escribe un mensaje...">
+              <button id="enviar-mensaje">Enviar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script type="module" src="./firebase.js"></script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>

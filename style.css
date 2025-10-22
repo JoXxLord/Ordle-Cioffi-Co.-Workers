@@ -1,0 +1,252 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: url("Fondo Cioffi.png") no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+}
+
+#login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: rgba(0,0,0,0.6);
+}
+.login-container {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #2e2e2e;
+}
+#login-form input, #login-form button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #2e2e2e;
+}
+#login-form button {
+  background: #2db1b1;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#login-form button:hover {
+  background: #2e2e2e;
+}
+#mostrar-registro, #registrar-btn {
+  background: #35cfcf;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-top: 8px;
+  cursor: pointer;
+  color: #1d1d1d;
+}
+#mostrar-registro:hover, #registrar-btn:hover {
+  background: #2db1b1;
+  color: white;
+}
+
+#app {
+  display: flex;
+  height: 100vh;
+  background: rgba(0,0,0,0.6);
+}
+.main-container {
+  display: flex;
+  width: 100%;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 320px;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.chat-container {
+  flex-grow: 1;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 12px;
+  margin-left: 15px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.chat-wrapper {
+  display: flex;
+  flex-direction: row;
+  flex-grow: 1;
+  gap: 10px;
+}
+
+#chat-admin-list {
+  background: #eee;
+  border-radius: 8px;
+  padding: 10px;
+  width: 180px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.chat-user {
+  background: #ddd;
+  padding: 6px;
+  border-radius: 6px;
+  margin: 4px 0;
+  cursor: pointer;
+  text-align: center;
+}
+.chat-user:hover {
+  background: #ccc;
+}
+.hidden {
+  display: none;
+}
+
+#chat-box {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  background: #f3f3f3;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.mensajes {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+.mensaje {
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 6px;
+  max-width: 80%;
+  word-wrap: break-word;
+  position: relative;
+}
+.enviado {
+  background: #2db1b1;
+  color: white;
+  align-self: flex-end;
+}
+.recibido {
+  background: #e0e0e0;
+  color: black;
+  align-self: flex-start;
+}
+.chat-input {
+  display: flex;
+  margin-top: 8px;
+}
+.chat-input input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.chat-input button {
+  background: #2db1b1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 15px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+.chat-input button:hover {
+  background: #2e2e2e;
+}
+
+#calendario {
+  width: 100%;
+  text-align: center;
+}
+#calendario table {
+  width: 90%;
+  margin: auto;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+#calendario th, #calendario td {
+  border: 1px solid #ddd;
+  padding: 4px;
+  cursor: pointer;
+}
+#calendario th {
+  background: #2db1b1;
+  color: white;
+}
+#calendario td:hover { background: #cf8fe6; }
+.seleccionado { background: #2db1b1 !important; font-weight: bold; }
+
+#nota-input {
+  width: calc(100% - 4px); 
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+#notas {
+  max-height: 300px;
+  overflow-y: auto;
+}
+.nota {
+  background: #cf8fe6;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+
+#citas-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; 
+}
+#citas-form input,
+#citas-form textarea,
+#citas-form button {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  box-sizing: border-box;
+}
+#guardar-trabajo-btn {
+  background: #2db1b1;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#guardar-trabajo-btn:hover {
+  background: #2e2e2e;
+}
